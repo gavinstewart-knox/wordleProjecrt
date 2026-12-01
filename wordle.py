@@ -188,7 +188,7 @@ def deleteLines(num):
       print('\033[1A', end='\x1b[2K', flush=True)
 
 
-#this function takes the user's guesses and their 
+#this function takes the gsme status
 def RenderBoard(appData):
     print("------------------")
     for i, line in enumerate(appData['game_status']):
